@@ -1,0 +1,21 @@
+{
+  "name": "ghost-crawler-detector",
+  "version": "1.0.0",
+  "description": "WordPress plugin to detect and analyze AI crawler visits",
+  "author": "Umang Prajapati <https://phptutorialpoints.in/>",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "format": "wp-scripts format",
+    "lint:js": "wp-scripts lint-js",
+    "lint:css": "wp-scripts lint-style"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^27.0.0"
+  },
+  "dependencies": {
+    "@wordpress/api-fetch": "^7.0.0",
+    "@wordpress/components": "^28.0.0",
+    "@wordpress/element": "^6.0.0"
+  }
+}
